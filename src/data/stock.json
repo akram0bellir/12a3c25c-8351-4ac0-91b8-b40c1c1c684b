@@ -1,0 +1,66 @@
+{
+ "sage": {
+  "Oak": "4 in stock",
+  "Teak": "8 in stock"
+ },
+ "venn": {
+  "Oak": "4 in stock",
+  "Teak": "12 in stock"
+ },
+ "holt": {
+  "Oak": "4 in stock",
+  "Teak": "6 in stock"
+ },
+ "noor": {
+  "Oak": "4 in stock",
+  "Teak": "12 in stock"
+ },
+ "sol": {
+  "Oak": "12 in stock",
+  "Teak": "10 in stock"
+ },
+ "runa": {
+  "Oak": "4 in stock",
+  "Teak": "8 in stock"
+ },
+ "nest": {
+  "Oak": "4 in stock",
+  "Teak": "6 in stock"
+ },
+ "fynn": {
+  "Oak": "12 in stock",
+  "Teak": "Hurry! Only 3 left in stock"
+ },
+ "lykke": {
+  "Oak": "4 in stock",
+  "Teak": "9 in stock"
+ },
+ "alba": {
+  "Oak": "2 in stock",
+  "Teak": "12 in stock"
+ },
+ "sona": {
+  "Oak": "4 in stock",
+  "Teak": "12 in stock"
+ },
+ "fjord": {
+  "Oak": "4 in stock",
+  "Teak": "8 in stock"
+ },
+ "skala": {
+  "Oak": "4 in stock",
+  "Teak": "12 in stock"
+ },
+ "haven": {
+  "Oak": "15 in stock",
+  "Teak": "12 in stock"
+ },
+ "elm": {
+  "Oak": "3 in stock",
+  "Teak": "15 in stock"
+ },
+ "kapp": {
+  "Oak": "3 in stock",
+  "Teak": "20 in stock"
+ }
+}

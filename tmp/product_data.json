@@ -1,0 +1,106 @@
+{
+ "sage": {
+  "price": "320,00 € 640,00 €",
+  "variants": "Material Oak Teak",
+  "cta": "1 Select Material",
+  "title": "Sage",
+  "desc": "Made from solid oak, this chair showcases the natural beauty of the wood with its smooth grain and warm finish.",
+  "related": "320,00 € View Holt 300,00 € View Noor 280,00 € View Kapp 300,00 € View Runa"
+ },
+ "venn": {
+  "price": "420,00 €",
+  "variants": "Material Oak Teak",
+  "cta": "1 Select Material",
+  "title": "Venn",
+  "desc": "Made from solid oak, this chair showcases the natural beauty of the wood with its smooth grain and warm finish.",
+  "related": "300,00 € View Sol 300,00 € View Alba 210,00 € 420,00 € View Skala 50% OFF"
+ },
+ "holt": {
+  "price": "320,00 €",
+  "variants": "Material Oak Teak",
+  "cta": "1 Select Material",
+  "title": "Holt",
+  "desc": "Made from solid oak, this chair showcases the natural beauty of the wood with its smooth grain and warm finish.",
+  "related": "320,00 € 640,00 € View Sage 50% OFF 300,00 € View Noor 280,00 € View Kapp 300,00 € View Runa"
+ },
+ "noor": {
+  "price": "300,00 €",
+  "variants": "Material Oak Teak",
+  "cta": "1 Select Material",
+  "title": "Noor",
+  "desc": "Made from solid oak, this chair showcases the natural beauty of the wood with its smooth grain and warm finish.",
+  "related": "320,00 € 640,00 € View Sage 50% OFF 320,00 € View Holt 280,00 € View Kapp 300,00 € View Runa"
+ },
+ "haven": {
+  "price": "320,00 € 640,00 €",
+  "variants": "Material Oak Teak",
+  "cta": "1 Select Material",
+  "title": "Haven",
+  "desc": "Made from solid oak, this chair showcases the natural beauty of the wood with its smooth grain and warm finish.",
+  "related": "280,00 € View Elm 450,00 € View Nest 300,00 € View Fynn 220,00 € View Lykke 54% OFF"
+ },
+ "elm": {
+  "price": "280,00 €",
+  "variants": "Material Oak Teak",
+  "cta": "1 Select Material",
+  "title": "Elm",
+  "desc": "Made from solid oak, this chair showcases the natural beauty of the wood with its smooth grain and warm finish.",
+  "related": "320,00 € 640,00 € View Haven 50% OFF 450,00 € View Nest 300,00 € View Fynn 220,00 € View Lykke 54% OFF"
+ },
+ "kapp": {
+  "price": "280,00 €",
+  "variants": "Material Oak Teak",
+  "cta": "1 Select Material",
+  "title": "Kapp",
+  "desc": "Made from solid oak, this chair showcases the natural beauty of the wood with its smooth grain and warm finish.",
+  "related": "320,00 € 640,00 € View Sage 50% OFF 320,00 € View Holt 300,00 € View Noor 300,00 € View Runa"
+ },
+ "sol": {
+  "price": "300,00 €",
+  "variants": "Material Oak Teak",
+  "cta": "1 Select Material",
+  "title": "Sol",
+  "desc": "Made from solid oak, this chair showcases the natural beauty of the wood with its smooth grain and warm finish.",
+  "related": "420,00 € View Venn 300,00 € View Alba 210,00 € 420,00 € View Skala 50% OFF"
+ },
+ "skala": {
+  "price": "210,00 € 420,00 €",
+  "variants": "Material Oak Teak",
+  "cta": "1 Select Material",
+  "title": "Skala",
+  "desc": "Made from solid oak, this chair showcases the natural beauty of the wood with its smooth grain and warm finish.",
+  "related": "420,00 € View Venn 300,00 € View Sol 300,00 € View Alba"
+ },
+ "nest": {
+  "price": "450,00 €",
+  "variants": "Material Oak Teak",
+  "cta": "1 Select Material",
+  "title": "Nest",
+  "desc": "Made from solid oak, this chair showcases the natural beauty of the wood with its smooth grain and warm finish.",
+  "related": "320,00 € 640,00 € View Haven 50% OFF 280,00 € View Elm 300,00 € View Fynn 220,00 € View Lykke 54% OFF"
+ },
+ "runa": {
+  "price": "300,00 €",
+  "variants": "Material Oak Teak",
+  "cta": "1 Select Material",
+  "title": "Runa",
+  "desc": "Made from solid oak, this chair showcases the natural beauty of the wood with its smooth grain and warm finish.",
+  "related": "320,00 € 640,00 € View Sage 50% OFF 320,00 € View Holt 300,00 € View Noor 280,00 € View Kapp"
+ },
+ "lykke": {
+  "price": "220,00 €",
+  "variants": "Material Oak Teak",
+  "cta": "1 Select Material",
+  "title": "Lykke",
+  "desc": "Made from solid oak, this chair showcases the natural beauty of the wood with its smooth grain and warm finish.",
+  "related": "320,00 € 640,00 € View Haven 50% OFF 280,00 € View Elm 450,00 € View Nest 300,00 € View Fynn"
+ },
+ "sona": {
+  "price": "420,00 €",
+  "variants": "Material Oak Teak",
+  "cta": "1 Select Material",
+  "title": "Sona",
+  "desc": "Made from solid oak, this chair showcases the natural beauty of the wood with its smooth grain and warm finish.",
+  "related": "320,00 € 640,00 € View Haven 50% OFF 280,00 € View Elm 450,00 € View Nest 300,00 € View Fynn"
+ }
+}

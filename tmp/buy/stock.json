@@ -1,0 +1,26 @@
+{
+ "haven": {
+  "none": "Material Oak Teak",
+  "oak": "Material Oak Teak 15 in stock",
+  "teak": "Material Oak Teak 12 in stock",
+  "ctaNone": "1 Select Material",
+  "ctaOak": "1 Add To Cart",
+  "ctaTeak": "1 Add To Cart"
+ },
+ "elm": {
+  "none": "Material Oak Teak",
+  "oak": "Material Oak Teak 3 in stock",
+  "teak": "Material Oak Teak 15 in stock",
+  "ctaNone": "1 Select Material",
+  "ctaOak": "1 Add To Cart",
+  "ctaTeak": "1 Add To Cart"
+ },
+ "kapp": {
+  "none": "Material Oak Teak",
+  "oak": "Material Oak Teak 3 in stock",
+  "teak": "Material Oak Teak 20 in stock",
+  "ctaNone": "1 Select Material",
+  "ctaOak": "1 Add To Cart",
+  "ctaTeak": "1 Add To Cart"
+ }
+}

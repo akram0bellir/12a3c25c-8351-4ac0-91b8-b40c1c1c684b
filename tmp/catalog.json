@@ -1,0 +1,108 @@
+{
+ "all": {
+  "d": [
+   {
+    "slug": "sage",
+    "name": "Sage",
+    "img": "https://framerusercontent.com/images/ggJfZ3SXgLDkDSgbnlBWaFUxmPk.png?scale-down-to=1024"
+   },
+   {
+    "slug": "venn",
+    "name": "Venn",
+    "img": "https://framerusercontent.com/images/yYLWsSIThGzudn2zKw0Wb4koj8.png?scale-down-to=1024"
+   },
+   {
+    "slug": "holt",
+    "name": "Holt",
+    "img": "https://framerusercontent.com/images/SYAR7zTVigzC7mgv745HOH4dmg.png?scale-down-to=1024"
+   },
+   {
+    "slug": "noor",
+    "name": "Noor",
+    "img": "https://framerusercontent.com/images/vTrJfjXHGV0J4ECovLJuNPdGg8.png?scale-down-to=1024"
+   },
+   {
+    "slug": "haven",
+    "name": "Haven",
+    "img": "https://framerusercontent.com/images/yYHBRzt10DB4XejQ5Ryjy1WcDFw.png?scale-down-to=1024"
+   },
+   {
+    "slug": "elm",
+    "name": "Elm",
+    "img": "https://framerusercontent.com/images/ymzPiAu4uaJ0K3vu595O2xdpyWY.png?scale-down-to=1024"
+   },
+   {
+    "slug": "kapp",
+    "name": "Kapp",
+    "img": "https://framerusercontent.com/images/iJjf4vyN8lA7ss2czi2hH8XBJ5Y.png?scale-down-to=1024"
+   },
+   {
+    "slug": "sol",
+    "name": "Sol",
+    "img": "https://framerusercontent.com/images/AI4t0V6X3l1WLYpNSHg1ozW2k.png?scale-down-to=1024"
+   },
+   {
+    "slug": "runa",
+    "name": "Runa",
+    "img": "https://framerusercontent.com/images/iNpQffoQhCjWmeui2qONazlqcE.png?scale-down-to=1024"
+   },
+   {
+    "slug": "nest",
+    "name": "Nest",
+    "img": "https://framerusercontent.com/images/iZcQmYN9TR0h0ayggDdZtavX6Y.png?scale-down-to=1024"
+   },
+   {
+    "slug": "fynn",
+    "name": "Fynn",
+    "img": "https://framerusercontent.com/images/WQ3VMw7niBNgeQjj1akO6nm6kuk.png?scale-down-to=1024"
+   },
+   {
+    "slug": "lykke",
+    "name": "Lykke",
+    "img": "https://framerusercontent.com/images/TBjf6f4a48NH4ch4WosP8wEFjo.png?scale-down-to=1024"
+   },
+   {
+    "slug": "alba",
+    "name": "Alba",
+    "img": "https://framerusercontent.com/images/KYhZO1pmfX4LDft5WMSVAWsNy7A.png?scale-down-to=1024"
+   },
+   {
+    "slug": "sona",
+    "name": "Sona",
+    "img": "https://framerusercontent.com/images/RfDZQ94bDDSEjQrcQ9AWyy4MlhU.png?scale-down-to=1024"
+   },
+   {
+    "slug": "fjord",
+    "name": "Fjord",
+    "img": "https://framerusercontent.com/images/YHEwx34vsINoWnulUmqZ0xKQ6Oc.png?scale-down-to=1024"
+   },
+   {
+    "slug": "skala",
+    "name": "Skala",
+    "img": "https://framerusercontent.com/images/LWD4822KCHnWOlyOH4PqORY.png?scale-down-to=1024"
+   }
+  ],
+  "head": {
+   "h1": "Shop",
+   "p": "Explore our Dark Collection, where deep hues and refined finishes bring an air of sophistication and drama to any room. "
+  }
+ },
+ "dark": {
+  "d": [],
+  "head": {
+   "h1": "Dark"
+  }
+ },
+ "modern": {
+  "d": [],
+  "head": {
+   "h1": "Modern"
+  }
+ },
+ "wood": {
+  "d": [],
+  "head": {
+   "h1": "Wood"
+  }
+ }
+}

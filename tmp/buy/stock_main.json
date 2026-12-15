@@ -1,0 +1,106 @@
+{
+ "sage": {
+  "none": "Material Oak Teak",
+  "oak": "Material Oak Teak 4 in stock",
+  "teak": "Material Oak Teak 8 in stock",
+  "ctaNone": "1 Select Material",
+  "ctaOak": "1 Add To Cart",
+  "ctaTeak": "1 Add To Cart"
+ },
+ "venn": {
+  "none": "Material Oak Teak",
+  "oak": "Material Oak Teak 4 in stock",
+  "teak": "Material Oak Teak 12 in stock",
+  "ctaNone": "1 Select Material",
+  "ctaOak": "1 Add To Cart",
+  "ctaTeak": "1 Add To Cart"
+ },
+ "holt": {
+  "none": "Material Oak Teak",
+  "oak": "Material Oak Teak 4 in stock",
+  "teak": "Material Oak Teak 6 in stock",
+  "ctaNone": "1 Select Material",
+  "ctaOak": "1 Add To Cart",
+  "ctaTeak": "1 Add To Cart"
+ },
+ "noor": {
+  "none": "Material Oak Teak",
+  "oak": "Material Oak Teak 4 in stock",
+  "teak": "Material Oak Teak 12 in stock",
+  "ctaNone": "1 Select Material",
+  "ctaOak": "1 Add To Cart",
+  "ctaTeak": "1 Add To Cart"
+ },
+ "sol": {
+  "none": "Material Oak Teak",
+  "oak": "Material Oak Teak 12 in stock",
+  "teak": "Material Oak Teak 10 in stock",
+  "ctaNone": "1 Select Material",
+  "ctaOak": "1 Add To Cart",
+  "ctaTeak": "1 Add To Cart"
+ },
+ "runa": {
+  "none": "Material Oak Teak",
+  "oak": "Material Oak Teak 4 in stock",
+  "teak": "Material Oak Teak 8 in stock",
+  "ctaNone": "1 Select Material",
+  "ctaOak": "1 Add To Cart",
+  "ctaTeak": "1 Add To Cart"
+ },
+ "nest": {
+  "none": "Material Oak Teak",
+  "oak": "Material Oak Teak 4 in stock",
+  "teak": "Material Oak Teak 6 in stock",
+  "ctaNone": "1 Select Material",
+  "ctaOak": "1 Add To Cart",
+  "ctaTeak": "1 Add To Cart"
+ },
+ "fynn": {
+  "none": "Material Oak Teak",
+  "oak": "Material Oak Teak 12 in stock",
+  "teak": "Material Oak Teak Hurry! Only 3 left in stock",
+  "ctaNone": "1 Select Material",
+  "ctaOak": "1 Add To Cart",
+  "ctaTeak": "1 Add To Cart"
+ },
+ "lykke": {
+  "none": "Material Oak Teak",
+  "oak": "Material Oak Teak 4 in stock",
+  "teak": "Material Oak Teak 9 in stock",
+  "ctaNone": "1 Select Material",
+  "ctaOak": "1 Add To Cart",
+  "ctaTeak": "1 Add To Cart"
+ },
+ "alba": {
+  "none": "Material Oak Teak",
+  "oak": "Material Oak Teak 2 in stock",
+  "teak": "Material Oak Teak 12 in stock",
+  "ctaNone": "1 Select Material",
+  "ctaOak": "1 Add To Cart",
+  "ctaTeak": "1 Add To Cart"
+ },
+ "sona": {
+  "none": "Material Oak Teak",
+  "oak": "Material Oak Teak 4 in stock",
+  "teak": "Material Oak Teak 12 in stock",
+  "ctaNone": "1 Select Material",
+  "ctaOak": "1 Add To Cart",
+  "ctaTeak": "1 Add To Cart"
+ },
+ "fjord": {
+  "none": "Material Oak Teak",
+  "oak": "Material Oak Teak 4 in stock",
+  "teak": "Material Oak Teak 8 in stock",
+  "ctaNone": "1 Select Material",
+  "ctaOak": "1 Add To Cart",
+  "ctaTeak": "1 Add To Cart"
+ },
+ "skala": {
+  "none": "Material Oak Teak",
+  "oak": "Material Oak Teak 4 in stock",
+  "teak": "Material Oak Teak 12 in stock",
+  "ctaNone": "1 Select Material",
+  "ctaOak": "1 Add To Cart",
+  "ctaTeak": "1 Add To Cart"
+ }
+}

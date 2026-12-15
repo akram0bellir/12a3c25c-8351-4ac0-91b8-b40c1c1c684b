@@ -1,0 +1,114 @@
+[
+ {
+  "href": "./shop/sage",
+  "name": "Sage",
+  "price": "320,00 €",
+  "old": "640,00 €",
+  "badge": "50% OFF"
+ },
+ {
+  "href": "./shop/venn",
+  "name": "Venn",
+  "price": "420,00 €",
+  "old": "",
+  "badge": ""
+ },
+ {
+  "href": "./shop/holt",
+  "name": "Holt",
+  "price": "320,00 €",
+  "old": "",
+  "badge": ""
+ },
+ {
+  "href": "./shop/noor",
+  "name": "Noor",
+  "price": "300,00 €",
+  "old": "",
+  "badge": ""
+ },
+ {
+  "href": "./shop/haven",
+  "name": "Haven",
+  "price": "320,00 €",
+  "old": "640,00 €",
+  "badge": "50% OFF"
+ },
+ {
+  "href": "./shop/elm",
+  "name": "Elm",
+  "price": "280,00 €",
+  "old": "",
+  "badge": ""
+ },
+ {
+  "href": "./shop/kapp",
+  "name": "Kapp",
+  "price": "280,00 €",
+  "old": "",
+  "badge": ""
+ },
+ {
+  "href": "./shop/sol",
+  "name": "Sol",
+  "price": "300,00 €",
+  "old": "",
+  "badge": ""
+ },
+ {
+  "href": "./shop/runa",
+  "name": "Runa",
+  "price": "300,00 €",
+  "old": "",
+  "badge": ""
+ },
+ {
+  "href": "./shop/nest",
+  "name": "Nest",
+  "price": "450,00 €",
+  "old": "",
+  "badge": ""
+ },
+ {
+  "href": "./shop/fynn",
+  "name": "Fynn",
+  "price": "300,00 €",
+  "old": "",
+  "badge": ""
+ },
+ {
+  "href": "./shop/lykke",
+  "name": "Lykke",
+  "price": "220,00 €",
+  "old": "",
+  "badge": "54% OFF"
+ },
+ {
+  "href": "./shop/alba",
+  "name": "Alba",
+  "price": "300,00 €",
+  "old": "",
+  "badge": ""
+ },
+ {
+  "href": "./shop/sona",
+  "name": "Sona",
+  "price": "420,00 €",
+  "old": "",
+  "badge": ""
+ },
+ {
+  "href": "./shop/fjord",
+  "name": "Fjord",
+  "price": "320,00 €",
+  "old": "",
+  "badge": ""
+ },
+ {
+  "href": "./shop/skala",
+  "name": "Skala",
+  "price": "210,00 €",
+  "old": "420,00 €",
+  "badge": "50% OFF"
+ }
+]

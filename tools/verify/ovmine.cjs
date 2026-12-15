@@ -1,0 +1,54 @@
+const {chromium}=require('playwright-core');const fs=require('fs');
+const out=process.argv[2];fs.mkdirSync(out,{recursive:true});
+const M='http://127.0.0.1:'+(process.env.MINE_PORT||4173);
+const log=[];const ok=(n,c,x='')=>log.push((c?'PASS ':'FAIL ')+n+(x?'  '+x:''));
+(async()=>{
+ const b=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true});
+ const errs=[];
+ {const ctx=await b.newContext({viewport:{width:1440,height:900},locale:'en-US'});const pg=await ctx.newPage();
+  pg.on('pageerror',e=>errs.push('pageerror '+e.message.slice(0,120)));pg.on('console',m=>{if(m.type()==='error')errs.push(m.text().slice(0,120))});
+  await pg.goto(M+'/shop',{waitUntil:'networkidle'});await pg.waitForTimeout(2000);
+  await pg.locator('.framer-17tgub5-container').first().hover();await pg.waitForTimeout(700);
+  ok('collections dropdown visible',await pg.locator('.framer-17tgub5-container .fj-dd a').first().isVisible());
+  await pg.screenshot({path:`${out}/dd_collections.png`});
+  await pg.mouse.move(700,600);await pg.waitForTimeout(300);
+  await pg.locator('.framer-1n1kxrq-container').first().hover();await pg.waitForTimeout(700);
+  ok('about dropdown visible',await pg.locator('.framer-1n1kxrq-container .fj-dd a').first().isVisible());
+  await pg.mouse.move(700,600);await pg.waitForTimeout(300);
+  await pg.locator('button[aria-label="Search Icon"]').first().click();await pg.waitForTimeout(900);
+  ok('search opens',await pg.locator('.__framer-search-modal-container').count()===1);
+  await pg.keyboard.type('sage');await pg.waitForTimeout(900);
+  const names=await pg.locator('.__framer-search-modal-container h3').allInnerTexts();ok('search results',names[0]==='Sage',names.join(','));
+  await pg.screenshot({path:`${out}/search_typed.png`});
+  await pg.keyboard.press('Enter');await pg.waitForTimeout(700);ok('search Enter navigates',pg.url().endsWith('/shop/sage'),pg.url());
+  // product page buy flow
+  await pg.waitForTimeout(1500);
+  ok('CTA disabled before material',await pg.locator('[aria-label="Select variant"]').count()>0);
+  await pg.getByRole('radio',{name:'Material Oak'}).first().click();await pg.waitForTimeout(500);
+  ok('stock text after Oak',(await pg.locator('text=/in stock/').first().innerText())==='4 in stock');
+  ok('Add to cart enabled',await pg.locator('[aria-label="Add to cart"]').count()>0);
+  await pg.screenshot({path:`${out}/sage_oak.png`});
+  await pg.locator('[name^="plus"]').first().click();await pg.waitForTimeout(300);
+  const q=await pg.locator('[aria-label="Add to cart"]').first().evaluate(e=>e.closest('.framer-1ov4m8e')?.innerText.replace(/\s+/g,' '));ok('qty 2 shown',/2/.test(q||''),q);
+  await pg.locator('[aria-label="Add to cart"]').first().click();await pg.waitForTimeout(900);
+  ok('cart drawer open',await pg.locator('.fj-slide.open').count()===1);
+  const ct=await pg.locator('.fj-slide').first().innerText();ok('cart text',/Sage/.test(ct)&&/Oak/.test(ct)&&/640,00/.test(ct),ct.replace(/\s+/g,' '));
+  await pg.screenshot({path:`${out}/cart_qty2.png`});
+  const hc=await pg.evaluate(()=>[...document.querySelectorAll('.framer-bhfgz6-container')].map(e=>e.textContent));ok('header count 2',hc.every(x=>x==='2'),hc.join(','));
+  await pg.locator('.fj-slide button[aria-label="Increase quantity"]').click();await pg.waitForTimeout(300);
+  ok('cart + increases',/3/.test(await pg.locator('.fj-slide').first().innerText()));
+  await pg.locator('.fj-slide button[aria-label="Remove"]').click();await pg.waitForTimeout(500);
+  ok('remove -> empty state',/Cart is empty/.test(await pg.locator('.fj-slide').first().innerText()));
+  await pg.screenshot({path:`${out}/cart_empty.png`});
+  await ctx.close()}
+ {const ctx=await b.newContext({viewport:{width:390,height:844},locale:'en-US'});const pg=await ctx.newPage();
+  pg.on('pageerror',e=>errs.push('pageerror '+e.message.slice(0,120)));
+  await pg.goto(M+'/',{waitUntil:'networkidle'});await pg.waitForTimeout(2000);
+  await pg.locator('.framer-19xh5cd').filter({visible:true}).first().click();await pg.waitForTimeout(700);
+  ok('mobile menu opens',await pg.locator('.fj-menu-overlay').count()===1);
+  await pg.screenshot({path:`${out}/menu_open.png`});
+  await pg.locator('.fj-menu-overlay a[href="/shop"]').first().click();await pg.waitForTimeout(600);
+  ok('menu link navigates + closes',pg.url().endsWith('/shop')&&await pg.locator('.fj-menu-overlay').count()===0,pg.url());
+  await ctx.close()}
+ ok('no console errors',errs.length===0,errs.slice(0,3).join(' | '));
+ console.log(log.join('\n'));await b.close()})();
